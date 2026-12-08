@@ -1,0 +1,55 @@
+{
+  "dataset": "StudentsPerformance 2.csv",
+  "rows": 1000,
+  "columns": [
+    "gender",
+    "race/ethnicity",
+    "parental level of education",
+    "lunch",
+    "test preparation course",
+    "math score",
+    "reading score",
+    "writing score"
+  ],
+  "overall_averages": {
+    "math score": 66.09,
+    "reading score": 69.17,
+    "writing score": 68.05
+  },
+  "gender_counts": {
+    "female": 518,
+    "male": 482
+  },
+  "math_average_by_parental_education": {
+    "master's degree": 69.75,
+    "bachelor's degree": 69.39,
+    "associate's degree": 67.88,
+    "some college": 67.13,
+    "some high school": 63.5,
+    "high school": 62.14
+  },
+  "math_average_by_test_preparation": {
+    "completed": 69.7,
+    "none": 64.08
+  },
+  "reading_average_by_race_ethnicity": {
+    "group A": 64.67,
+    "group B": 67.35,
+    "group C": 69.1,
+    "group D": 70.03,
+    "group E": 73.03
+  },
+  "score_averages_by_gender": {
+    "female": {
+      "math score": 63.63,
+      "reading score": 72.61,
+      "writing score": 72.47
+    },
+    "male": {
+      "math score": 68.73,
+      "reading score": 65.47,
+      "writing score": 63.31
+    }
+  },
+  "note": "Аналитическая сводка, рассчитанная из CSV. Это не нативная выгрузка воркбука Yandex DataLens."
+}
