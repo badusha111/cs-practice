@@ -1,0 +1,9 @@
+Открытый набор Movie Industry из репозитория Juanets/movie-stats:
+https://github.com/Juanets/movie-stats
+
+Исходный CSV:
+https://raw.githubusercontent.com/Juanets/movie-stats/master/movies.csv
+
+В проекте используется одна скачанная таблица без предварительного изменения.
+Программа пропускает строки, в которых нет года, оценки, бюджета, сборов,
+длительности или жанра.
